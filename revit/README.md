@@ -33,7 +33,7 @@ Arguments:
 - `warmup-epochs` - epochs for linear learning rate warmup
 - `EMB` - embedding size for scaling the model architecture
 
-You can also use this code to freely explore your own design of the redistributed architecture. Line 366 - 369 of revit_scratch.py can be modifed to freely adjust the dimension of each independent structural component in a DeiT model. 
+You can also use this code to freely explore your own design of the redistributed architecture. Line 366 - 369 of revit_scratch.py can be modified to freely adjust the dimension of each independent structural component in a DeiT model. 
 
 
 ## Licenses
