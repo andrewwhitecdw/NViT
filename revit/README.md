@@ -48,6 +48,6 @@ For license information regarding the DeiT repository, please refer to its [repo
 ## Acknowledgement
 
 
-This repository is built on top of the [timm](https://github.com/huggingface/pytorch-image-models) repository. We thank [Ross Wrightman](https://rwightman.com/) for creating and maintaining this high-quality library.  
+This repository is built on top of the [timm](https://github.com/huggingface/pytorch-image-models) repository. We thank [Ross Wightman](https://rwightman.com/) for creating and maintaining this high-quality library.  
 
 Part of this code is modified from the official repo of [DeiT](https://github.com/facebookresearch/deit.git). We thank the authors for their amazing work and releasing their code base. 
